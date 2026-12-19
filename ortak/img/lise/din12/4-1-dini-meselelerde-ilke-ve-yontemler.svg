@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="365" viewBox="0 0 400 365" role="img" aria-labelledby="t d" font-family="Segoe UI,Arial,sans-serif">
+<title id="t">Bir meselede gerekçeyi birleştirme</title><desc id="d">Teknik olgu ve etkiler ile dinî kaynak ve bağlam ayrı araştırma kollarıdır. Gerekçeler karşılaştırılarak değerlendirilir; uzmanlık ve yetki sınırları korunur.</desc>
+<rect width="400" height="365" rx="12" fill="#fafcfb"/>
+<text x="16" y="29" font-size="17" font-weight="700" fill="#263e4b">Bir meselede gerekçeyi birleştirme</text>
+<text x="102" y="83" font-size="15" fill="#263e4b" text-anchor="middle">Olgu ve etkiler</text>
+<text x="102" y="108" font-size="12" fill="#263e4b" text-anchor="middle">Güvenilir teknik bilgi</text>
+<text x="102" y="128" font-size="12" fill="#263e4b" text-anchor="middle">İlgili uzmanlık</text>
+<text x="297" y="83" font-size="15" fill="#263e4b" text-anchor="middle">Kaynak ve bağlam</text>
+<text x="297" y="108" font-size="12" fill="#263e4b" text-anchor="middle">Kur’an ve sünnet</text>
+<text x="297" y="128" font-size="12" fill="#263e4b" text-anchor="middle">Yorum yöntemi</text>
+<line x1="103" y1="149" x2="173" y2="204" stroke="#527c93" stroke-width="1.7"/>
+<path d="M167.08 203.01 L173 204 L170.64 198.48" fill="none" stroke="#527c93" stroke-width="1.7"/>
+<line x1="297" y1="149" x2="227" y2="204" stroke="#527c93" stroke-width="1.7"/>
+<path d="M229.36 198.48 L227 204 L232.92 203.01" fill="none" stroke="#527c93" stroke-width="1.7"/>
+<ellipse cx="200" cy="240" rx="132" ry="36" fill="#e4eef0" stroke="#527c93" stroke-width="1.5"/>
+<text x="200" y="236" font-size="15" fill="#263e4b" text-anchor="middle">Gerekçeleri karşılaştır</text>
+<text x="200" y="257" font-size="12" fill="#263e4b" text-anchor="middle">Benzerlik ve farkları incele</text>
+<line x1="200" y1="280" x2="200" y2="307" stroke="#527c93" stroke-width="1.7"/>
+<path d="M197.12 301.73 L200 307 L202.88 301.73" fill="none" stroke="#527c93" stroke-width="1.7"/>
+<text x="200" y="333" font-size="13" fill="#263e4b" text-anchor="middle">Yetki, zaruret ve uygulama sınırlarını belirt</text>
+</svg>
