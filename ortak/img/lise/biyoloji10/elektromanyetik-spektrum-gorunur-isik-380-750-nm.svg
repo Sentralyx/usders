@@ -24,7 +24,7 @@
 <text x="362.5" y="90.0" font-size="12" font-weight="800" fill="#64748b" text-anchor="middle">dalgası</text>
 <line x1="20.0" y1="121.1" x2="380.0" y2="121.1" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/>
 <polygon points="380.0,121.1 372.1,116.8 372.1,125.4" fill="#475569"/>
-<text x="200.0" y="139.1" font-size="13" font-weight="800" fill="#475569" text-anchor="middle">Dalga boyu uzar → enerji azalır</text>
+<text x="200.0" y="151.1" font-size="12" font-weight="800" fill="#475569" text-anchor="middle">Dalga boyu uzar → enerji azalır</text>
 <line x1="137.0" y1="109.1" x2="8.0" y2="163.1" stroke="#b45309" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 5"/>
 <line x1="199.0" y1="109.1" x2="392.0" y2="163.1" stroke="#b45309" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 5"/>
 <rect x="8" y="165.12" width="64" height="46" fill="#6d28d9"/>

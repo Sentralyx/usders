@@ -38,4 +38,6 @@
 <text x="176.0" y="291.6" font-size="13" font-weight="600" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">evet</text>
 <text x="266.0" y="226.6" font-size="13" font-weight="600" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">hayır</text>
 <text x="88.0" y="418.6" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">döngü</text>
+<text x="200.0" y="462.0" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Girdi A ≥ 1 olan bir doğal sayıdır.</text>
+<text x="200.0" y="482.0" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">A = 0 ise sonuç ayrıca 1 yazılır.</text>
 </svg>

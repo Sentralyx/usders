@@ -6,7 +6,7 @@
 <text x="200.0" y="28.0" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">Sözleşmeyle devlet</text>
 <rect x="54.0" y="55.1" width="340.0" height="58.6" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
 <text x="224.0" y="75.1" font-size="15" font-weight="800" fill="#1d4ed8" text-anchor="middle">Doğa hâli</text>
-<text x="224.0" y="97.4" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">Devlet ve yasa yoktur.</text>
+<text x="224.0" y="97.4" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">Ortak otorite yoktur.</text>
 <circle cx="24.0" cy="84.4" r="16" fill="#1d4ed8" stroke="none" stroke-width="1.6"/>
 <text x="24.0" y="89.4" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
 <line x1="224.0" y1="115.7" x2="224.0" y2="133.7" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>

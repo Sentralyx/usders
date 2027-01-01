@@ -16,7 +16,7 @@
   }
 
   function temizle(metin) {
-    return metin.replace(/[↘↗]/g, "").replace(/AmE:/g, "").replace(/\s+/g, " ").trim();
+    return metin.replace(/[→←↔⇒⇐↘↗]/g, " ").replace(/AmE:/g, "").replace(/\s+/g, " ").trim();
   }
 
   function durdur() {

@@ -10,7 +10,7 @@
 <path d="M615 180 L680 180" stroke="#17324d" stroke-width="2.5" fill="none" marker-end="url(#ok)"/>
 <rect x="690" y="130" width="270" height="100" rx="10" fill="white" stroke="#53768d" stroke-width="2"/><text x="704" y="163" font-size="22" fill="#17324d">2 asetil grubu: 4 C</text><text x="704" y="198" font-size="18" fill="#17324d">2 C, CO₂ olarak ayrılır</text>
 <path d="M825 245 L825 320" stroke="#17324d" stroke-width="2.5" fill="none" marker-end="url(#ok)"/>
-<rect x="690" y="335" width="270" height="100" rx="10" fill="white" stroke="#53768d" stroke-width="2"/><text x="704" y="368" font-size="22" fill="#17324d">Krebs: 4 CO₂</text><text x="704" y="403" font-size="18" fill="#17324d">Kalan 4 C ayrılır</text>
+<rect x="690" y="335" width="270" height="100" rx="10" fill="white" stroke="#53768d" stroke-width="2"/><text x="704" y="368" font-size="22" fill="#17324d">Krebs: 4 CO₂</text><text x="704" y="403" font-size="18" fill="#17324d">İki turda net 4 C ayrılır</text>
 <rect x="50" y="335" width="550" height="110" rx="10" fill="white" stroke="#53768d" stroke-width="2"/><text x="64" y="368" font-size="22" fill="#17324d">Toplam: 2 CO₂ + 4 CO₂ = 6 CO₂</text><text x="64" y="403" font-size="18" fill="#17324d">Elektronlar NADH ve FADH₂ ile taşınır</text>
 <text x="50" y="510" font-size="22" fill="#17324d">Karbon bilançosu ile ATP bilançosu ayrı izlenir. ETS elektron aktarır, O₂</text><text x="50" y="540" font-size="22" fill="#17324d">tüketir ve su oluşumuna katılır.</text>
 </g></svg>

@@ -15,7 +15,7 @@
 <text x="200.0" y="230.4" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">suitable according to Islamic rules</text>
 <rect x="6.0" y="255.0" width="388.0" height="58.6" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="1.6"/>
 <text x="200.0" y="275.0" font-size="15" font-weight="800" fill="#be185d" text-anchor="middle">gluten-free</text>
-<text x="200.0" y="297.0" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">without gluten (a protein in wheat)</text>
+<text x="200.0" y="297.0" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">without gluten (a cereal protein)</text>
 <rect x="6.0" y="321.6" width="388.0" height="58.6" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
 <text x="200.0" y="341.6" font-size="15" font-weight="800" fill="#6d28d9" text-anchor="middle">dairy-free / sugar-free</text>
 <text x="200.0" y="363.7" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">without milk products / without sugar</text>

@@ -10,7 +10,7 @@
 <text x="299.0" y="75.1" font-size="14.5" font-weight="800" fill="#ffffff" text-anchor="middle">Extracurricular activities</text>
 <text x="200.0" y="106.1" font-size="13.5" font-weight="800" fill="#475569" text-anchor="middle">Zamanı</text>
 <rect x="6.0" y="112.1" width="190.0" height="49.6" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="1.6"/>
-<text x="101.0" y="130.6" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">Ders saatlerinde yapılır.</text>
+<text x="101.0" y="130.6" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">Ders programıyla ilişkilidir.</text>
 <rect x="204.0" y="112.1" width="190.0" height="49.6" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
 <text x="299.0" y="130.6" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">Çoğunlukla ders</text>
 <text x="299.0" y="148.4" font-size="13.5" font-weight="500" fill="#1e293b" text-anchor="middle">sonrasında yapılır.</text>
